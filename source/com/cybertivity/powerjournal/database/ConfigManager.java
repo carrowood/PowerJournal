@@ -10,8 +10,8 @@ import com.cybertivity.powerjournal.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ConfigManager.java,v 1.2 2004/06/19 13:00:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: ConfigManager.java,v 1.3 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004-2004-2004-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author Administrator

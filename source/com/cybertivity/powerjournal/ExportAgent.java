@@ -16,8 +16,8 @@ import com.cybertivity.powerjournal.framework.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ExportAgent.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: ExportAgent.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
@@ -72,13 +72,9 @@ public class ExportAgent {
 
 
 
-	private File getExportDir(String filename, boolean dirsOnly) {
+	private File getExportDir(String filename) {
 		JFileChooser fc = new JFileChooser();
-		if (dirsOnly) {
-			fc.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
-		} else {
-			fc.setFileSelectionMode(JFileChooser.FILES_ONLY);
-		}
+		fc.setFileSelectionMode(JFileChooser.FILES_ONLY);
 		fc.setSelectedFile(new File(powerJournalDir + FILE_SEPARATOR + filename));
 		int returnVal = fc.showSaveDialog(content);
 		if (returnVal == JFileChooser.APPROVE_OPTION) {
@@ -88,6 +84,18 @@ public class ExportAgent {
 		}
 	}
 
+
+	private File getExportDir2(String filename) {
+		JFileChooser fc = new JFileChooser();
+		fc.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
+		fc.setSelectedFile(new File(powerJournalDir + FILE_SEPARATOR + filename));
+		int returnVal = fc.showDialog(content,"Select directory");
+		if (returnVal == JFileChooser.APPROVE_OPTION) {
+			return fc.getSelectedFile();
+		} else {
+			return null;
+		}
+	}
 
 	private void exportTemplates() {
 		//make sure template dir exists
@@ -147,7 +155,8 @@ public class ExportAgent {
 		try {
 			StringBuffer sb = new StringBuffer();
 			String exportSubDirPath = "entries";
-			File exportDir = getExportDir("export", true);
+			String containingDirName = "Journal_Entries";
+			File exportDir = getExportDir2("export");
 			if (exportDir == null) {
 				Dialogs.showInformation(content, DIALOG_CANCELED_TITLE, DIALOG_CANCELED_MSG);
 			} else {
@@ -160,7 +169,9 @@ public class ExportAgent {
 				String linkTableTemplateContents = (String) templateContents.get(linkTableTemplate);
 
 				//make subdir
-				File exportSubDir = makeExportSubDir(exportDir.getCanonicalPath() + FILE_SEPARATOR + exportSubDirPath);
+				File topDir = makeExportSubDir(exportDir.getCanonicalPath() + FILE_SEPARATOR + containingDirName);
+				File exportSubDir = makeExportSubDir(exportDir.getCanonicalPath() + FILE_SEPARATOR 
+					+ containingDirName + FILE_SEPARATOR +  exportSubDirPath);
 
 				//loop the entries
 				Integer previousEntryNumber = null;
@@ -185,7 +196,8 @@ public class ExportAgent {
 				//write index.html page
 				indexTemplateContents = UtilLib.replaceAllOccurances(indexTemplateContents, TAG_JOURNAL_NAME, currentJournalName);
 				indexTemplateContents = UtilLib.replaceAllOccurances(indexTemplateContents, TAG_ENTRY_LIST, linkTableForIndex);
-				FileOutputStream out = new FileOutputStream(exportDir.getAbsolutePath() + FILE_SEPARATOR + "index.html", false);
+				FileOutputStream out = new FileOutputStream(exportDir.getAbsolutePath() + FILE_SEPARATOR 
+					+ containingDirName + FILE_SEPARATOR + "index.html", false);
 				out.write(indexTemplateContents.getBytes());
 				out.close();
 
@@ -293,7 +305,7 @@ public class ExportAgent {
 		try {
 			StringBuffer sb = new StringBuffer();
 			String fileNameAndPath = "";
-			File exportDir = getExportDir(currentJournalName + ".csv", false);
+			File exportDir = getExportDir(currentJournalName + ".csv");
 			if (exportDir == null) {
 				Dialogs.showInformation(content, DIALOG_CANCELED_TITLE, DIALOG_CANCELED_MSG);
 			} else {
@@ -325,7 +337,7 @@ public class ExportAgent {
 		try {
 			StringBuffer sb = new StringBuffer();
 			String fileNameAndPath = "";
-			File exportDir = getExportDir(currentJournalName + ".txt", false);
+			File exportDir = getExportDir(currentJournalName + ".txt");
 			if (exportDir == null) {
 				Dialogs.showInformation(content, DIALOG_CANCELED_TITLE, DIALOG_CANCELED_MSG);
 			} else {

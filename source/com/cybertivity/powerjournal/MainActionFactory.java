@@ -1,9 +1,9 @@
 /*
- * Title:     Similated Intelligence
+ * Title:     Power Journal
  * Copyright: Copyright (c) 2001 Cybertivity
  * Company:   <A HREF="http://www.cybertivity.com">Cybertivity</A>
  * @author    <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
- * @version   $Id: MainActionFactory.java,v 1.1 2003/04/18 12:27:00 chris Exp $
+ * @version   $Id: MainActionFactory.java,v 1.2 2004/06/20 04:24:00 chris Exp $
  */
 package com.cybertivity.powerjournal;
 import com.cybertivity.powerjournal.framework.ActionFactory;
@@ -138,7 +138,7 @@ public class MainActionFactory extends ActionFactory {
 			//putValue(Action.SMALL_ICON, getIcon("Stop16.gif"));
 			//putValue(LARGE_ICON, getIcon("Stop24.gif"));
 			putValue(TOOL_TIP, "Cancel query");
-			putValue(ACTION_COMMAND_KEY, "cancel");
+			putValue(ACTION_COMMAND_KEY, ACTION_CANCEL);
 			putValue(ACCELERATOR_KEY, null);
 		}
 	}

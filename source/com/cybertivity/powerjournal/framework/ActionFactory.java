@@ -1,9 +1,9 @@
 /*
- * Title:     Similated Intelligence
+ * Title:     Power Journal
  * Copyright: Copyright (c) 2001 Cybertivity
  * Company:   <A HREF="http://www.cybertivity.com">Cybertivity</A>
  * @author    <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
- * @version   $Id: ActionFactory.java,v 1.1 2003/04/18 12:27:00 chris Exp $
+ * @version   $Id: ActionFactory.java,v 1.2 2004/06/20 04:24:00 chris Exp $
  */
 package com.cybertivity.powerjournal.framework;
 
@@ -65,7 +65,7 @@ public class ActionFactory {
 
 		if(command.equals("ok")) {
 			action = new OkAction();
-		} else if(command.equals("cancel")) {
+		} else if(command.toLowerCase().equals("cancel")) {
 			action = new CancelAction();
 		} else if(command.equals("dismiss")) {
 			action = new DismissAction();

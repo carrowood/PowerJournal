@@ -7,8 +7,8 @@ import javax.crypto.spec.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: EncryptionLib.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: EncryptionLib.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>

@@ -9,10 +9,10 @@ import javax.swing.JPanel;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: GridPanelBuilder.java,v 1.1 2003/04/18 12:27:00 chris Exp $
+ * Description:  $Id: GridPanelBuilder.java,v 1.2 2004/06/20 04:24:00 chris Exp $
  * Takes an array of GridPanelColumns and lays them out on a JPanel from left to
  * right. Each JComponent in the column is a row.
- * Copyright:    Copyright (c) 2001
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>

@@ -1,22 +1,16 @@
-/*
- * Title:     Similated Intelligence
- * Copyright: Copyright (c) 2001 Cybertivity
- * Company:   <A HREF="http://www.cybertivity.com">Cybertivity</A>
- * @author    <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
- * @version   $Id: ModelEvent.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- */
+
 package com.cybertivity.powerjournal.framework;
 
 /**
- *  Title: Simulated Intelligence Desc: Event raised by a Model. Copyright:
- *  Copyright (c) 2001 Chris Arrowood Company: <A
- *  HREF="http://www.cybertivity.com">Cybertivity</A>
- *
- * @author     <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood
- *      </A>
- * @created    May 2, 2001
- * @version    $Id: ModelEvent.java,v 1.1 2003/04/18 12:27:00 chris Exp $
+ * Title:        PowerJournal
+ * Description:  
+ * Copyright:    Copyright (c) 2001-2004
+ * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
+ * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
+ * @version 1.0
  */
+
+
 
 public class ModelEvent {
 	private Object initiator = null;

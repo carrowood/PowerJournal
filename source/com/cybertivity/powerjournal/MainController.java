@@ -20,8 +20,8 @@ import com.cybertivity.powerjournal.framework.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: MainController.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: MainController.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
@@ -32,7 +32,7 @@ import com.cybertivity.powerjournal.framework.*;
 public class MainController extends Controller {
 
 	public final static String APP_NAME = "PowerJournal";
-	public final static String APP_VERSION = "1.0";
+	public final static String APP_VERSION = "1.1";
 	private MainView mainView = null;
 	private EntryManager entryManager = null;
 	private ConfigManager configManager = null;
@@ -42,7 +42,7 @@ public class MainController extends Controller {
 	private String powerJournalDir = "";
 	private ArrayList journals = new ArrayList();
 	private NewJournalView newJournalView = null;
-	private String currentJournalName = null;
+	private static String currentJournalName = null;
 	private boolean isGuest = true;
 	private String encryptionPassword = null;
 	public final static String ERROR_TITLE_DB = "Database Error";
@@ -149,7 +149,7 @@ public class MainController extends Controller {
 			Dialogs.showInformation(content, "No Journals Found", "No journals were found.  The \"Create New Journal\" dialog will now appear.");
 			showNewJournalView();
 		} else {
-			ChooseJournalView chooseJournalView = new ChooseJournalView(content, journals);
+			ChooseJournalView chooseJournalView = ChooseJournalView.GetInstance(content, journals);
 			chooseJournalView.addObserver(this);
 			chooseJournalView.setVisible(true);
 		}
@@ -227,6 +227,10 @@ public class MainController extends Controller {
 		newJournalView.addObserver(this);
 		newJournalView.setVisible(true);
 	}
+	
+	public static String getCurrentJournalName(){
+		return currentJournalName;
+	}
 
 
 
@@ -270,7 +274,7 @@ public class MainController extends Controller {
 
 	private void doEasterEgg() {
 		Dialogs.showInformation(content, "Credits", "Credits: Written and designed by Chris Arrowood.\n\n"
-				 + "Sorry for such a lame easter egg, but my time \nhas been consumed with more important parts of this application.  \n Besides, what kind of idiot would hide an easter egg \nin open source program?  Well... I guess I would.  I just like to be fun.\n\n:-)");
+				 + "Sorry for such a lame easter egg, but my time \nhas been consumed with more important parts of this application.  \n Besides, what kind of idiot would hide an easter egg \nin an open source program?  Well... I guess I would.  I just like to be fun.\n\n:-)");
 	}
 
 
@@ -337,7 +341,9 @@ public class MainController extends Controller {
 		String action = event.getField();
 		Object arg = event.getValue();
 		ChangePasswordView view = (ChangePasswordView) event.getInitiator();
-		if (action.equals(ChangePasswordView.EVENT_CANCEL)) {
+		if (action.equals(MainActionFactory.ACTION_CANCEL) ){
+			//they are trying to close this window
+		} else if (action.equals(ChangePasswordView.EVENT_CANCEL)) {
 			view.closeDialog();
 			view.cleanUp();
 		} else if (action.equals(ChangePasswordView.EVENT_OK)) {
@@ -410,7 +416,7 @@ public class MainController extends Controller {
 			} else {
 				Dialogs.showInformation(content, ERROR_TITLE_ACTION_CANCELLED, ERROR_TITLE_MESSAGE_CANCELLED);
 			}
-		} catch (DBException e) {
+		} catch (DBException  e) {
 			Dialogs.showError(content, MainController.ERROR_TITLE_DB, e.getMessage());
 		}
 	}
@@ -420,7 +426,9 @@ public class MainController extends Controller {
 		String action = event.getField();
 		Object arg = event.getValue();
 		ChooseJournalView view = (ChooseJournalView) event.getInitiator();
-		if (action.equals(ChooseJournalView.EVENT_CANCEL)) {
+		if (action.equals(MainActionFactory.ACTION_CANCEL) ){
+			//they are trying to close this window
+		} else if (action.equals(ChooseJournalView.EVENT_CANCEL)) {
 			if (currentJournalName == null) {
 				int ans = Dialogs.getConfirm(content, "Exit?", "Do you wish to exit this program?");
 				if (ans == JOptionPane.OK_OPTION) {

@@ -8,7 +8,14 @@ LABEL := "PowerJournal"
 #[BeginProject]SOURCE := "\\PowerJournal.jcp" #[EndProject]
 
 ! Start Last Document Structure
-#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\database\\ConfigManager.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainController.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ChooseJournalView.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainView.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\framework\\DialogView.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ChangePasswordView.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ExportAgent.java" #[EndFile]
 
 ! Start Breakpoint Structure
+#[BeginBreakpoint]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ChooseJournalView.java" CLASS := "com.cybertivity.powerjournal.ChooseJournalView" VALUE := "163" CHECK := "1" #[EndBreakpoint]
+#[BeginBreakpoint]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainController.java" CLASS := "com.cybertivity.powerjournal.MainController" VALUE := "423" CHECK := "1" #[EndBreakpoint]
 

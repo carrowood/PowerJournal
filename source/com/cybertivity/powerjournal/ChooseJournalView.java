@@ -20,6 +20,7 @@ import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JCheckBox;
 import javax.swing.JComboBox;
+import javax.swing.JDialog;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
@@ -33,8 +34,8 @@ import com.cybertivity.powerjournal.gridpanel.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ChooseJournalView.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: ChooseJournalView.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
@@ -54,22 +55,44 @@ public class ChooseJournalView extends DialogView {
 	private JComboBox journalsCombo = null;
 	private ArrayList journals = null;
 	private JCheckBox isGuest = null;
+	private static ChooseJournalView instance = null;
 
 
-	public ChooseJournalView(JFrame parent, ArrayList journalsArg) {
+	private ChooseJournalView(JFrame parent, ArrayList journalsArg) {		
 		super(parent, true);
 		journals = journalsArg;
 		createWindow();
 		content.setTitle("Choose a Journal");
 		content.setResizable(false);
-		content.addWindowListener(new DeadlyWindowListener());
 		content.pack();
 		moveToCenter();
+		instance=this;		
 	}
 
-
+	public static synchronized ChooseJournalView GetInstance(JFrame parent, ArrayList journalsArg){		
+		if(instance==null){
+			instance = new ChooseJournalView(parent, journalsArg);
+		}
+		return instance;
+	}
+	
+	public Object clone() throws CloneNotSupportedException	{
+		throw new CloneNotSupportedException(); 
+		// that'll teach 'em
+	}	
+	
 	private void createWindow() {
 		content.getContentPane().add(createMainPanel());
+		
+		content.setDefaultCloseOperation(JDialog.DO_NOTHING_ON_CLOSE);
+		content.addWindowListener(
+			new WindowAdapter() {
+			    public void windowClosing(WindowEvent we) {
+			        //setLabel("Thwarted user attempt to close window.");
+			    }
+			}
+		);
+		
 	}
 
 
@@ -158,13 +181,6 @@ public class ChooseJournalView extends DialogView {
 	}
 
 
-	private class DeadlyWindowListener extends WindowAdapter {
-		public void windowClosing(WindowEvent evt) {
-			fireEvent(EVENT_CANCEL);
-		}
-	}
-
-
 	class CheckboxListener implements ItemListener {
 		public void itemStateChanged(ItemEvent e) {
 			if (e.getItem() == isGuest) {
@@ -217,6 +233,15 @@ public class ChooseJournalView extends DialogView {
 			if (event.getModifiers() == 0) {
 				if (keyCode == KeyEvent.VK_ENTER) {
 					fireEvent(EVENT_OK);
+				}
+				//for some reason backspace wasn't working?!?!
+				if(keyCode == KeyEvent.VK_BACK_SPACE){
+					String pw = journalPasswordTextField.getText();
+					if(pw.length()>0){
+						journalPasswordTextField.setText(
+							pw.substring(0,pw.length()-1)
+						);
+					}
 				}
 			}
 			event.consume();

@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import javax.swing.BorderFactory;
 import javax.swing.BoxLayout;
 import javax.swing.JButton;
+import javax.swing.JDialog;
 import javax.swing.JLabel;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
@@ -26,8 +27,8 @@ import com.cybertivity.powerjournal.gridpanel.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ChangePasswordView.java,v 1.1 2003/04/18 12:27:00 chris Exp $
- * Copyright:    Copyright (c) 2001
+ * Description:  $Id: ChangePasswordView.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
  * @version 1.0
@@ -49,7 +50,6 @@ public class ChangePasswordView extends DialogView {
 		createWindow();
 		content.setTitle("Change Journal Password");
 		content.setResizable(false);
-		content.addWindowListener(new DeadlyWindowListener());
 		content.pack();
 		moveToCenter();
 	}
@@ -71,6 +71,15 @@ public class ChangePasswordView extends DialogView {
 
 	private void createWindow() {
 		content.getContentPane().add(createJournalPanel());
+		
+		content.setDefaultCloseOperation(JDialog.DO_NOTHING_ON_CLOSE);
+		content.addWindowListener(
+			new WindowAdapter() {
+			    public void windowClosing(WindowEvent we) {
+			        //setLabel("Thwarted user attempt to close window.");
+			    }
+			}
+		);		
 	}
 
 
@@ -119,13 +128,6 @@ public class ChangePasswordView extends DialogView {
 		buttonPanel.add(okButton);
 		buttonPanel.add(cancelButton);
 		return buttonPanel;
-	}
-
-
-	private class DeadlyWindowListener extends WindowAdapter {
-		public void windowClosing(WindowEvent evt) {
-			fireEvent(EVENT_CANCEL);
-		}
 	}
 
 

@@ -5,11 +5,11 @@ VERSION := "1.10"
 LABEL := "PowerJournal"
 JDKPROFILE := "j2sdk1.4.0"
 ACTIVE := "1"
-OUTPUTPATH := "..\\..\\..\\..\\compiled"
+OUTPUTPATH := "\\Build\\Classes\\PowerJournal"
 COMPILER := "<Default>"
 
 ! Start RunTime Configuration Structure
-#[BeginRunTime]LABEL := "<Default>" RUNAPPLIC := "" RUNAPPLET := "" PARAM := "" RUN := "com.cybertivity.powerjournal.MainController" CHECK := "10" #[EndRunTime]
+#[BeginRunTime]LABEL := "<Default>" RUNAPPLIC := "<Default>" RUNAPPLET := "<Default>" RUNDEBUG := "<Default>" PARAM := "" RUN := "com.cybertivity.powerjournal.MainController" CHECK := "10" #[EndRunTime]
 ! Start Required Libraries Structure
 #[BeginRLibrary]LABEL := "PowerJournalLibs" #[EndRLibrary]
 
