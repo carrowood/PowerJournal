@@ -10,7 +10,7 @@ import com.cybertivity.powerjournal.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ConfigManager.java,v 1.3 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004-2004-2004-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
@@ -98,7 +98,7 @@ public class ConfigManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery(query);
-			resultSet.setFetchSize(1);
+			//resultSet.setFetchSize(1);  //this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			boolean more = resultSet.next();
 			if (more) {
 				returnString = resultSet.getString("value");

@@ -12,7 +12,7 @@ import com.cybertivity.powerjournal.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: EntryManager.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004-2004-2004-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
@@ -37,7 +37,7 @@ public class EntryManager extends DBManager {
 		super(journalManagerArg.url, journalManagerArg.driver, journalManagerArg.user, journalManagerArg.password);
 		tableName = journalName;
 		journalManager = journalManagerArg;
-		createDatabase(journalManager.dbType, journalManager.DB_NAME);
+		createDatabase(journalManager.getDBType(), journalManager.DB_NAME);
 		if (!tableExists(tableName)) {
 			createEntriesTables();
 		}
@@ -131,7 +131,7 @@ public class EntryManager extends DBManager {
 				else {
 					resultSet = statement.executeQuery("select id from " + tableName + " ");
 				}
-				resultSet.setFetchSize(1000);
+				//resultSet.setFetchSize(1000);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 				boolean more = resultSet.next();
 				while (more) {
 					entryIds.add(new Integer(resultSet.getInt("id")));
@@ -170,7 +170,7 @@ public class EntryManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery("select * from " + V01_TABLE_NAME + " order by date ASC");
-			resultSet.setFetchSize(1000);
+			//resultSet.setFetchSize(1000);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			boolean more = resultSet.next();
 			while (more) {
 				entries.add(createEntryFromCurrentRowFromPreviousVersion());
@@ -190,7 +190,7 @@ public class EntryManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery(query);
-			resultSet.setFetchSize(1);
+			//resultSet.setFetchSize(1);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			boolean more = resultSet.next();
 			if (more) {
 				returnEntry = createEntryFromCurrentRow();
@@ -435,9 +435,9 @@ public class EntryManager extends DBManager {
 
 
 	public void createEntriesTables() throws DBException {
-		if (journalManager.dbType.equals(ConfigManager.VALUE_DB_VERSION_HSQL)) {
+		if (journalManager.getDBType().equals(ConfigManager.VALUE_DB_VERSION_HSQL)) {
 			executeSQL("CREATE TABLE " + tableName + " (id INT NOT NULL IDENTITY, date DATETIME NOT NULL, private INT NOT NULL, description LONGVARCHAR, contents LONGVARCHAR)");
-		} else if (journalManager.dbType.equals(ConfigManager.VALUE_DB_VERSION_MYSQL)) {
+		} else if (journalManager.getDBType().equals(ConfigManager.VALUE_DB_VERSION_MYSQL)) {
 			executeSQL("CREATE TABLE  " + tableName + " (id INT UNSIGNED NOT NULL AUTO_INCREMENT, date DATETIME NOT NULL, private TINYINT NOT NULL, description TEXT, contents TEXT, PRIMARY KEY(id), UNIQUE(id), INDEX(id)) ");
 		}
 	}

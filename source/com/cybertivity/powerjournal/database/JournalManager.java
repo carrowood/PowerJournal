@@ -10,7 +10,7 @@ import com.cybertivity.powerjournal.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: JournalManager.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004-2004-2004-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
@@ -30,7 +30,7 @@ public class JournalManager extends DBManager {
 	private static JournalManager instance = null;
 	/**
 	 */
-	protected String dbType = null;
+	private String dbType = null;
 
 
 	public JournalManager(String dbTypeArg, String urlArg, String driverArg, String userArg, String passwordArg) throws DBException {
@@ -59,6 +59,9 @@ public class JournalManager extends DBManager {
 	}
 
 
+	public String getDBType(){
+		return dbType;
+	}
 
 	public HashMap exportAllJournalEntries(EntryManager entryManager) throws DBException {
 		HashMap journals = new HashMap();
@@ -238,7 +241,7 @@ public class JournalManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery(query);
-			resultSet.setFetchSize(1);
+			//resultSet.setFetchSize(1);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			resultSet.next();
 			String idString = resultSet.getString("id");
 			try {
@@ -272,7 +275,7 @@ public class JournalManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery(query);
-			resultSet.setFetchSize(1);
+			//resultSet.setFetchSize(1);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			resultSet.next();
 			passwordString = resultSet.getString("password");
 			statement.close();
@@ -300,7 +303,7 @@ public class JournalManager extends DBManager {
 			conn = getConnection();
 			statement = conn.createStatement();
 			resultSet = statement.executeQuery(query);
-			resultSet.setFetchSize(1);
+			//resultSet.setFetchSize(1);//this command started blowing up when I upgraded hSQLdb to 1.7.2.3
 			resultSet.next();
 			hashedPassword = resultSet.getString("password");
 			statement.close();

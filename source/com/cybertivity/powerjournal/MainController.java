@@ -20,7 +20,7 @@ import com.cybertivity.powerjournal.framework.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: MainController.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
@@ -772,6 +772,14 @@ public class MainController extends Controller {
 	private void exit(int resultCode) {
 		if (!singleEntryView.getSelectedEntryNumber().equals(SingleEntryView.INITIAL_ENTRY_NUMBER)) {
 			singleEntryController.saveCurrentEntry();
+		}
+		//SHUTDOWN COMPACT - for hsqldb's
+		try{
+			if(journalManager.getDBType()!=null){
+				ConfigManager.getInstance().shutDownDatabase(journalManager.getDBType());
+			}
+		}catch(DBException ex){
+			//ignore, we are shutting down
 		}
 		System.exit(resultCode);
 	}

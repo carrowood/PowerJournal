@@ -1,0 +1,20 @@
+! ** JCreator Workspace File (C)2000
+! ********** DO NOT EDIT *********
+
+VERSION := "1.00"
+LABEL := "PowerJournal"
+
+! Start Project Structure
+#[BeginProject]SOURCE := "\\PowerJournal.jcp" #[EndProject]
+
+! Start Last Document Structure
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\database\\ConfigManager.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\database\\JournalManager.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\database\\EntryManager.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\database\\DBManager.java" #[EndFile]
+#[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainController.java" #[EndFile]
+
+! Start Breakpoint Structure
+#[BeginBreakpoint]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainController.java" CLASS := "com.cybertivity.powerjournal.MainController" VALUE := "79" CHECK := "1" #[EndBreakpoint]
+#[BeginBreakpoint]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\MainController.java" CLASS := "com.cybertivity.powerjournal.MainController" VALUE := "95" CHECK := "1" #[EndBreakpoint]
+
