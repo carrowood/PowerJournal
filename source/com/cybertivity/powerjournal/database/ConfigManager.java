@@ -10,7 +10,7 @@ import com.cybertivity.powerjournal.*;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: ConfigManager.java,v 1.1 2003/04/18 12:27:00 chris Exp $
+ * Description:  $Id: ConfigManager.java,v 1.2 2004/06/19 13:00:00 chris Exp $
  * Copyright:    Copyright (c) 2001
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *
@@ -54,7 +54,7 @@ public class ConfigManager extends DBManager {
 			DatabaseOptionsView.HSQL_OPTION,	//1
 			"root",	                            //2
 			"secret",	                        //3
-			"172.0.0.1",	                    //4
+			"127.0.0.1",	                    //4
 			"3306",	                            //5
 			"skins/aquathemepack.zip",	        //6
 			"1"                                 //7
