@@ -1,4 +1,3 @@
-REM This is a test comment added to test SVN's commit email hook - delete me
 @echo off
 cls
 echo This method of running PowerJournal is intended for users that compiled
