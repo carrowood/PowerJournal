@@ -47,7 +47,7 @@ import com.l2fprod.gui.plaf.skin.SkinLookAndFeel;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: MainView.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *

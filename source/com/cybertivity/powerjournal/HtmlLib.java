@@ -2,7 +2,7 @@ package com.cybertivity.powerjournal;
 
 /**
  * Title:        PowerJournal
- * Description:  $Id: HtmlLib.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * Description:  $Id$
  * Copyright:    Copyright (c) 2001-2004
  * Company:      <A HREF="http://www.cybertivity.com">Cybertivity</A>
  *

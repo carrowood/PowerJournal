@@ -3,7 +3,7 @@
  * Copyright: Copyright (c) 2001 Cybertivity
  * Company:   <A HREF="http://www.cybertivity.com">Cybertivity</A>
  * @author    <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
- * @version   $Id: Controller.java,v 1.2 2004/06/20 04:24:00 chris Exp $
+ * @version   $Id$
  */
 package com.cybertivity.powerjournal.framework;
 
