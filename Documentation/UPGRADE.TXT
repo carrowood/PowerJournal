@@ -1,0 +1,4 @@
+********************************************
+IF YOU ARE UPGRADING
+********************************************
+Releases of PowerJournal before 1.0 used <home dir>/PowerJournal as the default directory to store information.  This version uses <home dir>/.PowerJournal (with a period before PowerJournal).  To migrate your data and configuration you will need to rename this directory BEFORE installing this version.

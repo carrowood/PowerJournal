@@ -1,0 +1,46 @@
+PowerJournal
+
+
+COPYRIGHT:
+  (c) 2001 Chris Arrowood (GNU GENERAL PUBLIC LICENSE,  Version 2, June 1991)
+  You may view the full copyright text at:
+  http://www.gnu.org/licenses/gpl.txt
+
+
+REQUIREMENTS:
+- An operating system that supports Java (ie most versions of Windows, Linux,
+  etc)
+- Sun's Java Runtime Enviroment 1.3 or higher available at http://java.sun.com/j2se/1.3/jre/ 
+
+
+This was tested under Windows 2000 and Linux on Intel processors, however
+since it is Java it *should* work on any operating system that supports Java.
+If you use it on some other platform with success (like Mac, Solaris, etc) 
+please let me know by leaving a post at 
+http://sourceforge.net/forum/?group_id=40377
+
+
+INSTALLATION:
+There are 2 ways to install this application.  The easiest is to use one of the
+install packages (setup.exe) that are available. Install packages are available
+for several popular operating systems including most version of Windows and
+Linux.  Some of the packages include the Java Runtime Engine that is required
+but if you already have it installed, it will give you the option of using the
+one you already have.
+The second method is to make it from the source code.  If you already have the
+Java make-tool called "ant" installed then this is very easy (available at
+http://jakarta.apache.org/ant/).  Simply download the source code to your
+computer, change into the "source" directory and type "ant". A directory will be
+created above the "source" directory named "Build/Jar" containing the compiled 
+jar file. If your Java Runtime Environment has been set up correctly then you 
+should be able to run the batch files provided in the "source" directory to 
+start the application (powerjournal.bat for windows, or powerjounal.sh for Unix 
+variants.)
+Thats all there is to it!  Enjoy!
+
+
+NOTES:
+ALWAYS BACKUP YOUR DATA!  The data files for this program is created by default
+in the powerjournal directory in the users home directory.
+
+

@@ -1,0 +1,26 @@
+v 1.0 - 2001-12-26
+---------------------------------
+- added skin support (themepacks)
+- added export to HTML
+- added export to text
+- added export to comma seperated values (comma delimited)
+- added a view showing multiple entries
+- set Control-E to view entry instead of Control-V
+- pressing "enter" in password field acts like pressing "OK"
+- set focus on "Description" textbox when creating a new entry
+- fixed incorrect handeling of single quotes
+
+v 0.2 - 2001-12-06
+---------------------------------
+- added guest mode
+- added private entries
+- added support for multiple journals
+- added MySql support
+- disabled menus while program starts
+- added ability to go to a specified entry
+- added frame icon to all dialog boxes
+- added a configuration database
+
+v 0.1 - 2001-11-22
+---------------------------------
+- initial release

@@ -1,0 +1,14 @@
+I am pleased to release the 1.0 version of PowerJournal.  This version includes several new features that I think you will find useful such as:
+
+- Supports "skins" so you can change the way the program looks
+- Export to text, csv, or HTML
+- includes a new multiple entry view
+- Easier navigation
+
+See LOG.TXT for full list of what has changed.
+
+As of this release there are no plans to continue development of this project, except for bug fixes.  It has matured into a usable project with a reasonable set of features and I am very satisfied with it.
+
+Enjoy and please leave feedback in the forums at https://sourceforge.net/forum/?group_id=40377 
+
+Thanks, Chris Arrowood 
