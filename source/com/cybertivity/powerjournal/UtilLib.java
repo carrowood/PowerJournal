@@ -10,7 +10,7 @@ import java.util.*;
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
  * @created December 4, 2001
  * @version 1.0
- */
+ **/
 
 public class UtilLib {
 
