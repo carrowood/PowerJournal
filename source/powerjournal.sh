@@ -1,1 +1,1 @@
-java -cp ../Build/Jar/PowerJournal.jar:../lib/mm.mysql-2.0.4-bin.jar:../lib/hsqldb.jar:../lib/jdbc2_0-stdext.jar:..\lib\jce1_2_1.jar:..\lib\sunjce_provider.jar com.cybertivity.powerjournal.MainController
+java -cp ../Build/Jar/PowerJournal.jar:../lib/skinlf.jar:../lib/mm.mysql-2.0.4-bin.jar:../lib/hsqldb.jar:../lib/jdbc2_0-stdext.jar:..\lib\jce1_2_1.jar:..\lib\sunjce_provider.jar com.cybertivity.powerjournal.MainController
