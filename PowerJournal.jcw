@@ -14,6 +14,7 @@ LABEL := "PowerJournal"
 #[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\framework\\DialogView.java" #[EndFile]
 #[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ChangePasswordView.java" #[EndFile]
 #[BeginFile]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ExportAgent.java" #[EndFile]
+#[BeginFile]SOURCE := "\\Documentation\\LOG.TXT" #[EndFile]
 
 ! Start Breakpoint Structure
 #[BeginBreakpoint]SOURCE := "\\source\\com\\cybertivity\\powerjournal\\ChooseJournalView.java" CLASS := "com.cybertivity.powerjournal.ChooseJournalView" VALUE := "163" CHECK := "1" #[EndBreakpoint]

@@ -1,3 +1,15 @@
+v 1.1 - 2004-6-20
+---------------------------------
+- Fixed Exception thrown when closing a window [901847]
+- Fixed issue where password can not be corrected [879240] 
+- Fixed missing lib in bat and sh files [782039]
+- Fixed default IP for mysql [701692]
+- Enhanced usability when saving to html [649506]
+- updated copyright notices
+- bundled new JRE that supports cut/copy/paste in JTextArea's
+- Removed installer option of choosing an existing JRE [973661]
+
+
 v 1.0 - 2001-12-26
 ---------------------------------
 - added skin support (themepacks)
@@ -8,7 +20,8 @@ v 1.0 - 2001-12-26
 - set Control-E to view entry instead of Control-V
 - pressing "enter" in password field acts like pressing "OK"
 - set focus on "Description" textbox when creating a new entry
-- fixed incorrect handeling of single quotes
+- fixed incorrect handling of single quotes
+
 
 v 0.2 - 2001-12-06
 ---------------------------------

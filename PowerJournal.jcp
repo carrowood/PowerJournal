@@ -18,6 +18,11 @@ COMPILER := "<Default>"
 LABEL := "Root"
 FILTER := ""
 
+#[BeginFile]SOURCE := "\\Documentation\\UPGRADE.TXT" #[EndFile]
+#[BeginFile]SOURCE := "\\Documentation\\INSTALL.TXT" #[EndFile]
+#[BeginFile]SOURCE := "\\Documentation\\LOG.TXT" #[EndFile]
+#[BeginFile]SOURCE := "\\Documentation\\README.TXT" #[EndFile]
+#[BeginFile]SOURCE := "\\Documentation\\RELEASE_NOTES.TXT" #[EndFile]
 #[BeginFolder]
 LABEL := "source"
 FILTER := ""
