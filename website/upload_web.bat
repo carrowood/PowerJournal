@@ -1,5 +1,5 @@
 @ECHO OFF
-REM $ID$
+REM $Id$
 pscp.exe index.html arrowood@shell.sourceforge.net:/home/groups/p/po/powerjournal/htdocs
 
 pause
