@@ -1,73 +1,130 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- $Id$ -->
 <html>
-<head>
-<title>PowerJournal</title>
-<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
-</head>
-
-<body bgcolor="#000033" text="#CCFFFF" link="#FFFF99" vlink="#CCCC00">
-<h2 align="center"><font face="Arial, Helvetica, sans-serif" color="#CC00CC">PowerJournal</font></h2>
-<p>&nbsp; </p>
-<p><font face="Arial, Helvetica, sans-serif"><b>LICENSE:</b><br>
-  (c) 2001 Chris Arrowood (GNU GENERAL PUBLIC LICENSE, Version 2, June 1991) You 
-  may view the full copyright text at: <a href="http://www.gnu.org/licenses/gpl.txt">http://www.gnu.org/licenses/gpl.txt</a> 
-  </font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>SHORT DESCRIPTION: </b><br>
-  An easy to use journal/diary application. Features include: Multiple journals, 
-  Private entries, Guest mode access to public entries, Built-in database (hSQL), 
-  Supports MySQL, Easy installation, Available for Windows, Mac, Linux, etc</font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>DETAILED DESCRIPTION: </b><br>
-  Maintains a database of entries in a journal-like format. The user can add, 
-  edit, and delete entries. Each entry is timestamped. Easy navigation through 
-  the entries is provided. I wrote this for my personal use but decided that I 
-  would make it open source so others could benefit by it. I had been using Microsoft 
-  Access as a journal and it met all of my functional needs. However, it was not 
-  cross platform so I could not use it on my Linux box. Also, I have been trying 
-  to break my dependencies on closed source, proprietary software. Thus, PowerJournal 
-  was born.</font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>FEEDBACK:</b><br>
-  Quality software isn't developed overnight. It is grown. Part of that growth 
-  process involves feedback from users. Open source software depends on this feedback 
-  as a vital tool to help make the software as rich and usable as possible. Support 
-  PowerJournal by giving feedback - whether positive or negative. There are both 
-  mailing lists and forums set up for PowerJournal users and developers to participate 
-  in. They can be found at <a href="http://sourceforge.net/projects/powerjournal">http://sourceforge.net/projects/powerjournal/</a></font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>SCREENSHOT:</b><br>
-  Since a picture is worth a thousand words... <a href="screenshot.gif" target="_blank">click 
-  here</a>.<br>
-  </font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>WARRANTY: </b><br>
-  As fully detailed in the copyright, there is no warranty of any kind on this 
-  product. See link provided in the COPYRIGHT section above for full details. 
-  </font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>REQUIREMENTS: </b><br>
-  See INSTALL file. </font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>INSTALLATION:<br>
-  </b></font><font face="Arial, Helvetica, sans-serif">See INSTALL file. </font></p>
-<p><font face="Arial, Helvetica, sans-serif"><b>DOWNLOAD: </b><br>
-  To download files, submit feature requests, track bugs, etc, visit<br>
-  <a href="http://sourceforge.net/projects/powerjournal">http://sourceforge.net/projects/powerjournal/</a></font></p>
-<blockquote> 
-  <blockquote> 
-    <blockquote> 
-      <blockquote>
-        <p><font face="Arial, Helvetica, sans-serif" color="#33FF33">** If you 
-          enjoy this software, send me a postcard from your part of the world, 
-          whether it's Kansas, Europe, or China. The encouragement will go a long 
-          way! ;-)<br>
-          Chris Arrowood<br>
-          2295 Golden Valley Dr<br>
-          Lawrenceville GA 30043<br>
-          USA </font></p>
-      </blockquote>
-    </blockquote>
-  </blockquote>
-</blockquote>
-<hr>
-<p align="left"><font face="Arial, Helvetica, sans-serif" size="-1" color="#009999">A 
-  big thank you to <a href="http://sourceforge.net/">SOURCEFORGE.net</a> for hosting 
-  this website and project. I can't count how many times I have found a software 
-  solution that I needed from their repository!</font></p>
-<p align="center"><a href="http://sourceforge.net/"><img src="http://sourceforge.net/images/sf_logo_metal2.jpg" border="0"></a></p>
-<p>&nbsp; </p>
-</body>
+	<head>
+		<title>PowerJournal</title>
+		<META http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+		<meta content="Microsoft Visual Studio .NET 7.1" name="GENERATOR">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<STYLE type="text/css"> P { TEXT-INDENT: 1cm }
+	.DefTerm { BORDER-TOP-WIDTH: thin; BORDER-LEFT-WIDTH: thin; BORDER-BOTTOM-WIDTH: thin; MARGIN-BOTTOM: 0px; TEXT-INDENT: 0px; BACKGROUND-COLOR: whitesmoke; BORDER-RIGHT-WIDTH: thin }
+	.Def { MARGIN-TOP: 0px; MARGIN-LEFT: 1cm; TEXT-INDENT: 0px; MARGIN-RIGHT: 20px }
+	H3 { BORDER-TOP: mediumpurple thin solid; FONT-FAMILY: Arial; BACKGROUND-COLOR: lavender }
+	BODY { FONT-FAMILY: Arial, Tahoma, 'Times New Roman' }
+	H4 { MARGIN-RIGHT: 25%; BORDER-BOTTOM: thin double }
+	H1 { PADDING-BOTTOM: 0.5cm; MARGIN: 0.75cm 10% 1cm; COLOR: darkslateblue; BORDER-TOP-STYLE: double; TEXT-INDENT: 0cm; PADDING-TOP: 0.5cm; BORDER-RIGHT-STYLE: double; BORDER-LEFT-STYLE: double; BACKGROUND-COLOR: whitesmoke; TEXT-ALIGN: center; BORDER-BOTTOM-STYLE: double }
+	P.Warning { BORDER-RIGHT: thin solid; PADDING-RIGHT: 0.25cm; BORDER-TOP: thin solid; PADDING-LEFT: 0.25cm; FONT-SIZE: x-small; PADDING-BOTTOM: 0.25cm; MARGIN-LEFT: 25%; BORDER-LEFT: thin solid; TEXT-INDENT: 0cm; MARGIN-RIGHT: 25%; PADDING-TOP: 0.25cm; BORDER-BOTTOM: thin solid; FONT-STYLE: italic; BACKGROUND-COLOR: peachpuff }
+	P.Tip { BORDER-RIGHT: #9999ff thin solid; PADDING-RIGHT: 0.25cm; BORDER-TOP: #9999ff thin solid; PADDING-LEFT: 0.25cm; FONT-SIZE: x-small; PADDING-BOTTOM: 0.25cm; MARGIN-LEFT: 25%; BORDER-LEFT: #9999ff thin solid; COLOR: navy; TEXT-INDENT: 0cm; MARGIN-RIGHT: 25%; PADDING-TOP: 0.25cm; BORDER-BOTTOM: #9999ff thin solid; BACKGROUND-COLOR: lightyellow }
+	P.Code { BORDER-RIGHT: olive thin solid; PADDING-RIGHT: 0.25cm; BORDER-TOP: olive thin solid; PADDING-LEFT: 0.25cm; FONT-SIZE: x-small; PADDING-BOTTOM: 0.25cm; MARGIN-LEFT: 10%; BORDER-LEFT: olive thin solid; COLOR: darkgreen; TEXT-INDENT: 0cm; MARGIN-RIGHT: 10%; PADDING-TOP: 0.25cm; BORDER-BOTTOM: olive thin solid; FONT-FAMILY: Monospace, Serif, Sans-Serif; BACKGROUND-COLOR: honeydew }
+		</STYLE>
+	</head>
+	<body>
+		<TABLE id="Table1" cellSpacing="1" cellPadding="1" width="775" align="center" border="0">
+			<TR>
+				<TD>
+					<H1>PowerJournal</H1>
+					<H3>Short Description</H3>
+					<P>An easy to use journal/diary application. Features include: Multiple journals, 
+						Private entries, Guest mode access to public entries, Built-in database (hSQL), 
+						Supports MySQL, Easy installation, Available for Windows, Mac, Linux, etc</P>
+					<H3>
+						Detailed Description</H3>
+					<P>Maintains a database of entries in a journal-like format. The user can add, 
+						edit, and delete entries. Each entry is timestamped. Easy navigation through 
+						the entries is provided. I wrote this for my personal use but decided that I 
+						would make it open source so others could benefit by it. I had been using 
+						Microsoft Access as a journal and it met all of my functional needs. However, 
+						it was not cross platform so I could not use it on my Linux box. Also, I have 
+						been trying to break my dependencies on closed source, proprietary software. 
+						Thus, PowerJournal was born.</P>
+					<P>&nbsp;</P>
+					<H3>
+						Screenshot</H3>
+					<P>Since a picture is worth a thousand words... <A href="http://powerjournal.sourceforge.net/screenshot.gif" target="_blank">
+							click here</A>.</P>
+					<H3>Feedback</H3>
+					<P>Quality software isn't developed overnight. It is grown. Part of that growth 
+						process involves feedback from users. Open source software depends on this 
+						feedback as a vital tool to help make the software as rich and usable as 
+						possible. Support PowerJournal by giving feedback - whether positive or 
+						negative. There are both mailing lists and forums set up for PowerJournal users 
+						and developers to participate in. They can be found at <A href="http://sourceforge.net/projects/powerjournal/">
+							http://sourceforge.net/projects/powerjournal/</A></P>
+					<H3>Contributions</H3>
+					<P>
+						There are several ways to help this project:</P>
+					<H4>
+						Development</H4>
+					<P>If you know Java and want to add features or even take over the project 
+						permanently, then feel free to contact me:&nbsp;(arrowood at 
+						users.sourceforge.net)</P>
+					<P></P>
+					<H4>Monatary Donations</H4>
+					<P>This software is free and no payment is required for its use.&nbsp; However, 
+						donations go a long way to offset the time put into a quality peice of 
+						software. If you enjoy this software and wish to donate, please be aware 
+						that&nbsp;a portion&nbsp;will go towards charity (see below.) The rest I will 
+						spend on myself, probably on programming books or software.&nbsp; Your 
+						munificence and support is appreciated!</P>
+					<BR>
+					<TABLE id="Table2" align="center">
+						<TR>
+							<TD vAlign="top"><A href="http://sourceforge.net/donate/index.php?group_id=40377"><IMG height="32" alt="Donate to this project" src="http://images-ssl.sourceforge.net/images/project-support.jpg"
+										width="88" border="0"></A></TD>
+							<TD vAlign="top"><B><A href="http://sourceforge.net/donate/index.php?group_id=40377">Donate</A></B></TD>
+						</TR>
+					</TABLE>
+					<P class="Tip">
+						Note<BR>
+						The following charities will receive a percent of your donation:
+						<BR>
+						10% - Electronic Frontier Foundation (EFF)&nbsp;
+						<BR>
+						10% - SourceForge.net
+					</P>
+					<P></P>
+					<H4>Postcard or Email Encouragement</H4>
+					<P dir="ltr" style="MARGIN-RIGHT: 0px">If a donation isn't your style and you enjoy 
+						this software, send me a postcard from your part of the world, whether it's 
+						Kansas, Europe, China, or where ever. The encouragement will go a long way! ;-)
+					</P>
+					<P class="Def" dir="ltr" style="MARGIN-RIGHT: 0px">Chris Arrowood
+						<BR>
+						2295 Golden Valley Dr
+						<BR>
+						Lawrenceville GA 30043 USA</P>
+					<P class="Def" dir="ltr" style="MARGIN-RIGHT: 0px">or email me (arrowood at 
+						users.sourceforge.net)
+					</P>
+					<H3>Downloads and Source Code</H3>
+					<P class="DefTerm">
+					Installer with Source Code
+					<P class="Def">
+						You can download the latest version of PowerJournal from the <A href="http://sourceforge.net/projects/powerjournal/">
+							project page</A>
+					.
+					<P class="DefTerm">
+					Source Code
+					<P class="Def">You can also download the&nbsp;source code&nbsp;of PowerJournal from 
+						the <A href="http://sourceforge.net/projects/powerjournal/">project page</A> .
+					</P>
+					<P class="Def">
+						<H3>License</H3>
+					<P>(c) 2001-2004 Chris Arrowood (GNU GENERAL PUBLIC LICENSE, Version 2, June 1991) 
+						You may view the full copyright text at: <A href="http://www.gnu.org/licenses/gpl.txt">
+							http://www.gnu.org/licenses/gpl.txt</A></P>
+					<H3>Acknowledgements</H3>
+					<P align="left">Thanks to Sourceforge for their generosity in hosting this project!</P>
+					<P align="center">
+						<BR>
+						<A href="http://sourceforge.net"><IMG src="http://sourceforge.net/sflogo.php?group_id=117651&amp;type=5" width="210" height="62"
+								border="0" alt="SourceForge.net Logo"></A></P>
+				</TD>
+			</TR>
+		</TABLE>
+		<P align="center">
+			<a href="http://validator.w3.org/check?uri=referer"><img border="0" src="http://www.w3.org/Icons/valid-html40" alt="Valid HTML 4.0!" height="31"
+					width="88"></a>
+		</P>
+	</body>
 </html>
