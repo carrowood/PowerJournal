@@ -12,6 +12,7 @@ import java.awt.GridBagConstraints;
  * @author <A HREF="mailto:chris.arrowood@cybertivity.com">Chris Arrowood</A>
  * @created December 3, 2001
  * @version 1.0
+ * $ID$
  */
 
 public class GridPanelColumn {
