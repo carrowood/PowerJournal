@@ -1,113 +1,298 @@
-! ** JCreator Project File (C)2000
-! ********** DO NOT EDIT *********
+<?xml version="1.0" encoding="UTF-8"?>
 
-VERSION := "1.10"
-LABEL := "PowerJournal"
-JDKPROFILE := "j2sdk1.4.0"
-ACTIVE := "1"
-OUTPUTPATH := "..\\..\\..\\..\\..\\..\\Builds\\PowerJournal"
-COMPILER := "<Default>"
-
-! Start RunTime Configuration Structure
-#[BeginRunTime]LABEL := "<Default>" RUNAPPLIC := "<Default>" RUNAPPLET := "<Default>" RUNDEBUG := "<Default>" PARAM := "" RUN := "com.cybertivity.powerjournal.MainController" CHECK := "10" #[EndRunTime]
-! Start Required Libraries Structure
-#[BeginRLibrary]LABEL := "PowerJournalDeps" #[EndRLibrary]
-
-! Start Project Folder Structure
-#[BeginFolder]
-LABEL := "Root"
-FILTER := ""
-
-#[BeginFile]SOURCE := "\\Documentation\\RELEASE_NOTES.TXT" #[EndFile]
-#[BeginFile]SOURCE := "\\Documentation\\README.TXT" #[EndFile]
-#[BeginFile]SOURCE := "\\Documentation\\LOG.TXT" #[EndFile]
-#[BeginFile]SOURCE := "\\Documentation\\INSTALL.TXT" #[EndFile]
-#[BeginFile]SOURCE := "\\Documentation\\UPGRADE.TXT" #[EndFile]
-#[BeginFolder]
-LABEL := "website"
-FILTER := ""
-
-#[BeginFile]SOURCE := ".\\website\\index.html" #[EndFile]
-#[EndFolder]
-#[BeginFolder]
-LABEL := "source"
-FILTER := ""
-
-#[BeginFolder]
-LABEL := "com"
-FILTER := ""
-
-#[BeginFolder]
-LABEL := "cybertivity"
-FILTER := ""
-
-#[BeginFolder]
-LABEL := "powerjournal"
-FILTER := ""
-
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\UtilLib.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\SingleEntryView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\SingleEntryController.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\PasswordLib.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\NewJournalView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\MultiEntryView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\MultiEntryController.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\MainView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\MainController.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\MainActionFactory.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\HtmlLib.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\ExportAgent.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\EntryView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\EntryController.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\Entry.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\EncryptionLib.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\DatabaseOptionsView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\ChooseJournalView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\ChangePasswordView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\Base64.java" #[EndFile]
-#[BeginFolder]
-LABEL := "gridpanel"
-FILTER := ""
-
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\gridpanel\\GridPanelException.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\gridpanel\\GridPanelColumn.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\gridpanel\\GridPanelBuilder.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\gridpanel\\GridComponent.java" #[EndFile]
-#[EndFolder]
-#[BeginFolder]
-LABEL := "framework"
-FILTER := ""
-
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\ViewEvent.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\View.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\VectorTableModel.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\TabDialogView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\StatusBar.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\Splash.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\PanelView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\PanelDialogView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\ModelEvent.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\Model.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\FrameView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\ExceptionDialog.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\DialogView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\Dialogs.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\Controller.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\ButtonView.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\framework\\ActionFactory.java" #[EndFile]
-#[EndFolder]
-#[BeginFolder]
-LABEL := "database"
-FILTER := ""
-
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\database\\JournalManager.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\database\\EntryManager.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\database\\DBManager.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\database\\DBException.java" #[EndFile]
-#[BeginFile]SOURCE := ".\\source\\com\\cybertivity\\powerjournal\\database\\ConfigManager.java" #[EndFile]
-#[EndFolder]
-#[EndFolder]
-#[EndFolder]
-#[EndFolder]
-#[EndFolder]
-#[EndFolder]
+<project>
+	<settings>
+		<label>PowerJournal</label>
+		<root_path>\</root_path>
+		<output_path>..\..\..\..\..\Builds\PowerJournal\</output_path>
+		<source_path>\</source_path>
+		<jdkprofile_ref>j2sdk1.4.0</jdkprofile_ref>
+		<compiler_ref>&lt;Default&gt;</compiler_ref>
+		<ant_ref/>
+	</settings>
+	<ant_events/>
+	<run_items/>
+	<runtimes>
+		<runtime>
+			<label>&lt;Default&gt;</label>
+			<application_ref>&lt;Default&gt;</application_ref>
+			<applet_ref>&lt;Default&gt;</applet_ref>
+			<debugger_ref>&lt;Default&gt;</debugger_ref>
+			<param/>
+			<run>com.cybertivity.powerjournal.MainController</run>
+			<verify>true</verify>
+		</runtime>
+	</runtimes>
+	<libraries>
+		<library_ref>PowerJournalDeps</library_ref>
+	</libraries>
+	<files>
+		<include>
+			<folderitem>
+				<path>lib</path>
+			</folderitem>
+			<folderitem>
+				<path>source</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com\cybertivity</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com\cybertivity\powerjournal</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com\cybertivity\powerjournal\database</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com\cybertivity\powerjournal\framework</path>
+			</folderitem>
+			<folderitem>
+				<path>source\com\cybertivity\powerjournal\gridpanel</path>
+			</folderitem>
+			<folderitem>
+				<path>source\skins</path>
+			</folderitem>
+			<folderitem>
+				<path>website</path>
+			</folderitem>
+			<fileitem>
+				<path>lib\hsqldb.jar</path>
+				<folder>lib</folder>
+			</fileitem>
+			<fileitem>
+				<path>lib\jdbc2_0-stdext.jar</path>
+				<folder>lib</folder>
+			</fileitem>
+			<fileitem>
+				<path>lib\mm.mysql-2.0.4-bin.jar</path>
+				<folder>lib</folder>
+			</fileitem>
+			<fileitem>
+				<path>lib\skinlf.jar</path>
+				<folder>lib</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\build.xml</path>
+				<folder>source</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\Base64.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\ChangePasswordView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\ChooseJournalView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\DatabaseOptionsView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\EncryptionLib.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\Entry.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\EntryController.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\EntryView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\ExportAgent.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\HtmlLib.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\MainActionFactory.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\MainController.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\MainView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\MultiEntryController.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\MultiEntryView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\NewJournalView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\PasswordLib.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\SingleEntryController.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\SingleEntryView.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\UtilLib.java</path>
+				<folder>source\com\cybertivity\powerjournal</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\database\ConfigManager.java</path>
+				<folder>source\com\cybertivity\powerjournal\database</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\database\DBException.java</path>
+				<folder>source\com\cybertivity\powerjournal\database</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\database\DBManager.java</path>
+				<folder>source\com\cybertivity\powerjournal\database</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\database\EntryManager.java</path>
+				<folder>source\com\cybertivity\powerjournal\database</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\database\JournalManager.java</path>
+				<folder>source\com\cybertivity\powerjournal\database</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\ActionFactory.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\ButtonView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\Controller.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\Dialogs.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\DialogView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\ExceptionDialog.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\FrameView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\Model.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\ModelEvent.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\PanelDialogView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\PanelView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\Splash.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\StatusBar.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\TabDialogView.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\VectorTableModel.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\View.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\framework\ViewEvent.java</path>
+				<folder>source\com\cybertivity\powerjournal\framework</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\gridpanel\GridComponent.java</path>
+				<folder>source\com\cybertivity\powerjournal\gridpanel</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\gridpanel\GridPanelBuilder.java</path>
+				<folder>source\com\cybertivity\powerjournal\gridpanel</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\gridpanel\GridPanelColumn.java</path>
+				<folder>source\com\cybertivity\powerjournal\gridpanel</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\com\cybertivity\powerjournal\gridpanel\GridPanelException.java</path>
+				<folder>source\com\cybertivity\powerjournal\gridpanel</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\aquathemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\beosthemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\macosthemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\modernthemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\whistlerthemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>source\skins\xplunathemepack.zip</path>
+				<folder>source\skins</folder>
+			</fileitem>
+			<fileitem>
+				<path>website\index.html</path>
+				<folder>website</folder>
+				<url>website\index.html</url>
+				<browser>true</browser>
+			</fileitem>
+		</include>
+	</files>
+	<tasks/>
+</project>
