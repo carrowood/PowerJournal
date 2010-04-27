@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<workspace>
+	<settings>
+		<label>PowerJournal</label>
+	</settings>
+	<users>
+		<user>
+			<path>PowerJournal.jcu</path>
+		</user>
+	</users>
+	<projects>
+		<project>
+			<path>PowerJournal.jcp</path>
+		</project>
+	</projects>
+</workspace>
